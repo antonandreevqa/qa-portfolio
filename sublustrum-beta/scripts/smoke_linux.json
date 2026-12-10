@@ -1,0 +1,11 @@
+{
+  "_": "linux_smoke.py settings for Framework 16 (2560x1600). Coordinates are screen points; boxes are fractions of the screen (x1, y1, x2, y2). continue_xy and menu_boxes are calibrated from ref-menu.png after the first run.",
+  "preset": "high",
+  "continue_key": "",
+  "continue_xy": [400, 554],
+  "menu_boxes": [[0.75, 0.155, 0.96, 0.24], [0.755, 0.665, 0.955, 0.835]],
+  "loaded_max_diff": 35,
+  "settle_s": 8,
+  "phase_s": 20,
+  "pan_px": 3000
+}

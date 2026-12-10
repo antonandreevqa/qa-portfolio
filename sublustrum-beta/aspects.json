@@ -1,0 +1,15 @@
+[
+  {"id": "onboarding", "title": "Cold start", "charters": ["01-cold-start"]},
+  {"id": "movement", "title": "Movement and camera", "charters": ["02-movement"]},
+  {"id": "visual", "title": "Visuals and flicker", "charters": ["02-movement", "03-machines"]},
+  {"id": "machines", "title": "Machines and feedback", "charters": ["03-machines"]},
+  {"id": "echophone", "title": "Echophone", "charters": ["04-echophone"]},
+  {"id": "organophone", "title": "Organophone", "charters": ["05-organophone"]},
+  {"id": "inventory", "title": "Spiral inventory", "charters": ["06-inventory-controls"]},
+  {"id": "controls", "title": "Controls", "charters": ["06-inventory-controls"]},
+  {"id": "diary", "title": "Diary and voice-over", "charters": ["07-diary-locale"]},
+  {"id": "localization", "title": "Russian and English", "charters": ["07-diary-locale"]},
+  {"id": "saveload", "title": "Save and load", "charters": ["08-saveload"]},
+  {"id": "performance", "title": "Performance", "charters": ["09-performance"]},
+  {"id": "stability", "title": "Crashes and exceptions", "charters": ["10-stability"]}
+]
