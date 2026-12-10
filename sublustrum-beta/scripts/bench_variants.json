@@ -1,0 +1,115 @@
+{
+  "_note": "base: settings of sessions 01–02 (everything at maximum, read from the registry). Values are indices of the game's menu items. There is no ray tracing option in the game menu. base = preset High (top), FSR, SMAA, SSAO, 120 fps.",
+  "base": {
+    "overall_quality": 3,
+    "shadow_quality": 2,
+    "shadow_distance": 2,
+    "soft_shadows": 1,
+    "ambient_occlusion": 2,
+    "custom_preset_ambient_occlusion": 2,
+    "texture_quality": 2,
+    "post_process_aa": 3,
+    "anisotropic_filtering": 2,
+    "upscaling_technology": 1,
+    "resolution_scale": 100,
+    "fps_limit": 3,
+    "v_sync": 0
+  },
+  "order": [
+    "base",
+    "power_high",
+    "shadows_low",
+    "soft_shadows_off",
+    "shadow_distance_low",
+    "ao_off",
+    "aa_off",
+    "upscaling_off",
+    "scale_75",
+    "textures_low",
+    "nolog",
+    "d3d12",
+    "d3d12_power_high"
+  ],
+  "variants": {
+    "base": {
+      "prefs": {},
+      "why": "reference: everything at maximum"
+    },
+    "rt_off": {
+      "prefs": {},
+      "manual": "turn ray tracing off in the menu",
+      "why": "hypothesis for long stalls",
+      "note": "the graphics menu has no ray tracing option (top preset High, shading up to SSAO); variant not run"
+    },
+    "shadows_low": {
+      "prefs": {
+        "shadow_quality": 0
+      },
+      "why": "shadows from many light sources"
+    },
+    "soft_shadows_off": {
+      "prefs": {
+        "soft_shadows": 0
+      },
+      "why": "shadow filtering"
+    },
+    "shadow_distance_low": {
+      "prefs": {
+        "shadow_distance": 0
+      },
+      "why": "how many objects cast shadows"
+    },
+    "ao_off": {
+      "prefs": {
+        "ambient_occlusion": 0,
+        "custom_preset_ambient_occlusion": 0
+      },
+      "why": "ambient occlusion"
+    },
+    "aa_off": {
+      "prefs": {
+        "post_process_aa": 0
+      },
+      "why": "anti-aliasing"
+    },
+    "upscaling_off": {
+      "prefs": {
+        "upscaling_technology": 0
+      },
+      "why": "XeSS/FSR"
+    },
+    "scale_75": {
+      "prefs": {
+        "resolution_scale": 75
+      },
+      "why": "GPU load: if stalls are CPU-bound, there should be no difference"
+    },
+    "textures_low": {
+      "prefs": {
+        "texture_quality": 0
+      },
+      "why": "video memory: the A750 has 8 GB"
+    },
+    "nolog": {
+      "prefs": {},
+      "launch": "-nolog",
+      "why": "hypothesis: Debug.Log with a stack trace on every sound"
+    },
+    "power_high": {
+      "prefs": {},
+      "power": "SCHEME_MIN",
+      "why": "power plan: Balanced may park cores and lower clocks; SCHEME_BALANCED is restored after the run"
+    },
+    "d3d12": {
+      "prefs": {},
+      "launch": "-force-d3d12",
+      "why": "graphics API: D3D12 instead of the default D3D11"
+    },
+    "d3d12_power_high": {
+      "prefs": {},
+      "launch": "-force-d3d12",
+      "power": "SCHEME_MIN",
+      "why": "D3D12 + High performance power plan"
+    }
+  }
+}

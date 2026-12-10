@@ -1,0 +1,33 @@
+[
+  {
+    "id": "SL-EXAMPLE",
+    "aspect": "echophone",
+    "title": "EXAMPLE — Echophone signal differs on a repeat approach to the same object",
+    "severity": "major",
+    "build": "buildid from Get-Playtest",
+    "language": "en",
+    "preset": "high",
+    "dlss": "off",
+    "resolution": "1920x1080",
+    "audio_out": "headphones",
+    "steps": [
+      "Headphones, language EN, preset high, DLSS off, 1920x1080.",
+      "Take the Echophone in the first room where it is available.",
+      "Approach an object the device has already marked, walk back to the door and approach it again."
+    ],
+    "expected": "A repeat approach to the same object gives the same signal.",
+    "actual": "What actually happened, one sentence per observation step.",
+    "evidence": [
+      "shots/1610-echophone-max.png"
+    ],
+    "regression_of": "",
+    "anton_yes": false,
+    "reviews": {
+      "sonnet_log": "",
+      "opus_draft": "",
+      "grok": "",
+      "luna": "",
+      "neon": ""
+    }
+  }
+]

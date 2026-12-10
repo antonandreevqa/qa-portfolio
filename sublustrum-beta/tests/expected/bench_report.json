@@ -1,0 +1,48 @@
+{
+  "base": {
+    "phases": {
+      "still": {
+        "frames": 1801,
+        "fps": 100.0,
+        "p99_ms": 10.3,
+        "low1_fps": 97.1,
+        "max_ms": 10.3,
+        "hitches_per_min": 0.0,
+        "cpu_busy": 3.0,
+        "gpu_busy": 7.0
+      },
+      "all": {
+        "frames": 5204,
+        "fps": 96.3,
+        "p99_ms": 10.3,
+        "low1_fps": 20.8,
+        "max_ms": 60.0,
+        "hitches_per_min": 39.99,
+        "cpu_busy": 3.0,
+        "gpu_busy": 7.0
+      },
+      "pan": {
+        "frames": 1620,
+        "fps": 90.0,
+        "p99_ms": 60.0,
+        "low1_fps": 16.7,
+        "max_ms": 60.0,
+        "hitches_per_min": 120.0,
+        "cpu_busy": 3.0,
+        "gpu_busy": 7.0
+      },
+      "walk": {
+        "frames": 1783,
+        "fps": 99.0,
+        "p99_ms": 10.3,
+        "low1_fps": 48.2,
+        "max_ms": 30.0,
+        "hitches_per_min": 0.0,
+        "cpu_busy": 3.0,
+        "gpu_busy": 7.0
+      }
+    },
+    "stacks": {},
+    "warnings": []
+  }
+}
