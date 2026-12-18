@@ -59,7 +59,7 @@ table.fb th{color:var(--mut);font-weight:550;font-size:12px}
 <p class="lede" style="margin:0 0 6px"><a href="ru/">Русский</a> · <b>English</b></p>
 <h1>Sublustrum: beta test of the chapter 1 playtest</h1>
 <p class="lede">Anton Andreev, QA. Hardware enthusiast with huge gaming experience. 8 years in testing; in game development, UFL (Unreal Engine 5, PC and consoles). <a href="../../">Portfolio</a></p>
-<p class="lede">Public playtest, December 2026: Windows (Intel Arc A750, GTX Titan X) and Linux via Proton (Radeon 890M). <b>Main finding:</b> on the Intel Arc A750, turning the camera gives 74–128 stutters per minute; on a GTX Titan X in the same PC, 0–3.</p>
+<p class="lede">Public playtest, December 2026: Windows (Intel Arc A750, GTX Titan X) and Linux via Proton (Radeon 890M). <b>Main finding:</b> on the Intel Arc A750, turning the camera gives 74–128 stutters per minute on the “Balanced” power plan (12–25 on “High performance”); on a GTX Titan X in the same PC, 0–3.</p>
 <nav class="tabs" role="tablist"><button data-t="over">Overview</button><button data-t="perf">Performance<span class=n>2</span></button><button data-t="tech">Technical errors<span class=n>3</span></button><button data-t="game">Gameplay bugs<span class=n>2</span></button><button data-t="obs">Observations<span class=n>6</span></button><button data-t="qol">Usability and suggestions<span class=n>9</span></button></nav><section class="pane" id="p-over">
 <div class="tiles">
 <div class="tile"><div class="big">4 <span class="unit">play sessions</span></div><div class="cap">2 on Windows (Arc A750), 2 on Linux (Radeon 890M), about 2.7 h; plus measurements on the Titan X</div></div>
@@ -69,7 +69,7 @@ table.fb th{color:var(--mut);font-weight:550;font-size:12px}
 </div>
 
 <div class="card"><h2>Key findings</h2><ul>
-<li><b>Stutters when turning the camera</b> on Intel Arc A750 (D3D11): 74–128 per minute; at the same spot on GTX Titan X 0–3, on Radeon 890M 0 (SL-001).</li>
+<li><b>Stutters when turning the camera</b> on Intel Arc A750 (D3D11): 74–128 per minute on the “Balanced” power plan, 12–25 on “High performance”; at the same spot, 0–3 on a GTX Titan X and 0 on a Radeon 890M (SL-001).</li>
 <li><b>The phonograph recording plays without subtitles</b> after leaving the recording window (SL-003).</li>
 <li><b>The dolmen at the end of the playtest</b>: 20 fps on average (19–22) on the 890M with FSR and my settings; other scenes with the same settings run at 55–59 (SL-010).</li>
 <li><b>HDRP light cookie atlas error</b>: logged 321 times in one session on Linux; a lighting defect is possible. On Windows (Arc A750, 1920×1080), not once in 12 launches (SL-011).</li>
@@ -100,7 +100,7 @@ table.fb th{color:var(--mut);font-weight:550;font-size:12px}
 <h3 class="ch"><i class="who me">me</i> My decisions</h3>
 <ul class="dec">
 <li><b>Second platform: a laptop with integrated graphics.</b> The genre, and indie games in general, suit handhelds; a laptop with an integrated Radeon 890M is the closest to them of the hardware I have. So all free play on 15–16.12 was on the Framework 16 via Proton.</li>
-<li><b>A control on different hardware.</b> I put a GTX Titan X into the same PC in place of the Arc A750: camera-turn stutters dropped to 0–3 per minute versus 74–128; on the 890M at the same spot, 0. That narrowed SL-001 down to the Intel Arc + D3D11 combination.</li>
+<li><b>A control on different hardware.</b> I put a GTX Titan X into the same PC in place of the Arc A750: camera-turn stutters dropped to 0–3 per minute on both power plans, versus 74–128 on “Balanced” and 12–25 on “High performance”; on the 890M at the same spot, 0. That narrowed SL-001 down to the Intel Arc + D3D11 combination.</li>
 <li><b>I mark issues by voice without leaving the game.</b> Each remark is tied to a timestamp right away, and the ticket gets my words from that moment, not a retelling.</li>
 <li><b>Graphics settings attached to every save.</b> I asked for this so that it is clear which settings a finding happened on. I also asked for an autosave every 20 minutes, but in these sessions it never fired (the script did not recognise the pause menu), so the repro points come from my own saves.</li>
 <li><b>I correct the agent based on what I saw.</b> SL-004: the agent took the window that closed for the diary, but it is the item examine view. SL-007: the box is not a desk drawer but a box on the floor by the desk. The final cave is a dolmen. The diary holds notes, not entries by date.</li>
