@@ -127,8 +127,9 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
 
 <header class="top">
   <nav class="lang-switch" aria-label="Язык / Language" style="justify-self:end;font-family:var(--font-mono);font-size:var(--step--1);letter-spacing:0.04em;color:var(--muted);margin-bottom:-6px"><span aria-current="page" style="color:var(--fg)">Русский</span> · <a href="en/" hreflang="en" lang="en">English</a></nav>
-  <span class="eyebrow">Warhammer 40,000: Rogue Trader · отчёт игрока-тестировщика</span>
+  <span class="eyebrow">Warhammer 40,000: Rogue Trader · прохождение с DLC</span>
   <h1>Rogue Trader: баг-репорт</h1>
+  <p style="font-size:var(--step--1);color:var(--muted)">Антон Андреев, QA: 8 лет в тестировании, в играх — UFL (Unreal Engine 5, ПК и консоли). <a href="../ru/">Портфолио</a></p>
   <p class="lede">Баги, найденные за прохождение игры с DLC. Сверху четыре бага с шагами, ожидаемым и фактическим результатом и вложениями: сейвом, видео или скриншотом. Дальше четыре мелких бага с сейвом, видео или скриншотом, три описанных коротко и пять плавающих наблюдений.</p>
   <dl class="meta">
     <div><dt>Сборка</dt><dd>Steam 1.3.2.13</dd></div>
@@ -138,9 +139,9 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
     <div><dt>RAM</dt><dd>32 GB DDR4-3600</dd></div>
     <div><dt>Язык игры</dt><dd>русский</dd></div>
   </dl>
+  <p style="font-size:var(--step--1);color:var(--muted)">Проверено на сборке 1.3.2.13 в апреле 2025; готов перепроверить на текущей версии.</p>
   <div class="links">
     <a href="https://drive.google.com/drive/folders/1KJNfe7GpIGcr2kOPfEfrYqRlJijdSxmn?usp=drive_link" target="_blank" rel="noopener">Все вложения: сейвы, видео, скриншоты</a>
-    <a href="https://drive.google.com/file/d/1BJ7xekrQbQ0f5IPo_tsWCScf4Fh3flb0/view?usp=drive_link" target="_blank" rel="noopener">Полный отчёт AIDA64 о системе</a>
   </div>
 </header>
 
@@ -195,7 +196,7 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
       </ol></dd>
       <dt>Ожидаемо</dt><dd>Есть проекты пятого уровня без требования «Бастиона». «Бастион» требует 6 безопасности, а последовательное сотрудничество с Миссией Касбаллики не позволяет её набрать.</dd>
       <dt>Фактически</dt><dd>Все проекты пятого уровня требуют «Бастион». Альтернативные ветки развития отрезаны, треть квеста «Три скорбных Фаланги» не выполнить, и сюжетная линия DLC остаётся незакрытой, хотя напрямую с Даргонусом она не связана.</dd>
-      <dt>Обход</dt><dd>Правка сохранения: так я и закрыл квест. Через редактор сохранений баг можно и сэмулировать.</dd>
+      <dt>Обход</dt><dd>Правка сохранения: так я и закрыл квест.</dd>
       <dt>Вложения</dt><dd class="files"><a href="https://drive.google.com/file/d/1yAyJYwiAMRkFUC7UhidTGHD3V9YU36sb/view?usp=drive_link" target="_blank" rel="noopener">Manual_384_Dargonus.zks</a></dd>
     </dl>
     <a class="back" href="#summary">К сводке</a>
@@ -212,12 +213,12 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
       <dt>Шаги</dt><dd><ol>
         <li>Загрузить сейв Extra Turns.</li>
         <li>Начать бой.</li>
-        <li>За Гестера применить «Предусмотрительность».</li>
+        <li>За офицера-псайкера (в сейве это Гестер) применить «Предусмотрительность».</li>
         <li>Применить «Особое поручение» на Кассию.</li>
         <li>Завершить ход Кассии.</li>
       </ol></dd>
-      <dt>Ожидаемо</dt><dd>После дополнительного хода ход возвращается к Гестеру, и он продолжает.</dd>
-      <dt>Фактически</dt><dd>Ход Гестера пропускается, ходят противники.</dd>
+      <dt>Ожидаемо</dt><dd>После дополнительного хода ход возвращается к офицеру, и он продолжает.</dd>
+      <dt>Фактически</dt><dd>Ход офицера пропускается, ходят противники.</dd>
       <dt>Обход</dt><dd>Перезагрузка боя.</dd>
       <dt>Вложения</dt><dd class="files">
         <a href="https://drive.google.com/file/d/1_601HVsCD3axA7A9C6fWq7RLlsEXhvIm/view?usp=drive_link" target="_blank" rel="noopener">Manual_386_Extra_Turns.zks</a>
@@ -254,7 +255,7 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
       <div class="tags"><span class="id">RT-04</span><span class="sev s-mid">Средний</span><span class="chip">Экономика · репутация</span></div>
       <h3>Собранные на 100% грузы ксеноартефактов при обмене дают 0 репутации</h3>
     </div>
-    <p class="why"><b>Почему это проблема.</b> Миссия Касбаллики принимает ксеноартефакты по 500 репутации за груз, но у двух полных грузов стоимость нулевая, и обмен ничего не даёт. Откуда эти грузы взялись, я не запомнил, поэтому прикладываю сейв с ними.</p>
+    <p class="why"><b>Почему это проблема.</b> Миссия Касбаллики принимает ксеноартефакты по 500 репутации за груз, но у двух полных грузов стоимость нулевая, и обмен ничего не даёт. В приложенном сейве эти грузы уже есть.</p>
     <dl class="fields">
       <dt>Шаги</dt><dd><ol>
         <li>Поговорить с Высоким Фактотумом и выбрать торговлю.</li>
@@ -336,7 +337,7 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
 <section class="group" id="brief">
   <header>
     <h2>Описаны коротко</h2>
-    <p>Полное описание с шагами и вложениями пока не делал. Кроме этих трёх, осталось много мелочи, которую я не расписывал.</p>
+    <p>Коротко, без шагов и вложений.</p>
   </header>
 
   <article class="bug s-mid" id="rt-09">
@@ -382,7 +383,7 @@ footer .sel { user-select: all; color: var(--fg); font-family: var(--font-mono);
 </section>
 
 <footer>
-  <p>Антон Андреев, QA. Готов перепроверить баги на актуальной версии.</p>
+  <p>Антон Андреев, QA. <a href="../ru/">Портфолио</a></p>
   <p><span class="sel">anton.andreev.qa@gmail.com</span> · <a href="https://www.linkedin.com/in/akrapoy/" target="_blank" rel="noopener">LinkedIn</a></p>
 </footer>
 

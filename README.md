@@ -4,11 +4,13 @@
 
 QA engineer, eight years in QA. Recent games work: UFL on Unreal Engine 5.4 and 5.6, PC and consoles.
 
+**Site: https://antonandreevqa.github.io/qa-portfolio/** (who I am and the main finding of each project on one page).
+
 ## Contents
 
 | Project | What it shows |
 |---|---|
-| [Sublustrum beta test: results](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/) ([Русский](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/ru/)) | Beta test of the public playtest of Sublustrum, chapter 1 (Unity 6 HDRP), on Windows (Intel Arc A750, GTX Titan X) and Linux/Proton (Radeon 890M): 13 tickets with steps, clips and saves for reproduction, a camera-turn stutter narrowed down to Intel Arc + D3D11 by comparing three GPUs, 26 smoke runs, 9 design suggestions. |
+| [Sublustrum beta test: results](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/) ([Русский](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/ru/)) | Beta test of the public playtest of Sublustrum, chapter 1 (Unity 6 HDRP), on Windows (Intel Arc A750, GTX Titan X) and Linux/Proton (Radeon 890M): 7 tickets with steps and evidence (clips, logs, saves for reproduction), 6 observations that still need a repeat, a camera-turn stutter narrowed down to Intel Arc + D3D11 by comparing three GPUs, 26 one-minute automated measurement runs on Linux, 9 design suggestions. |
 | [Sublustrum beta toolkit](sublustrum-beta/) | How the testing was set up: exploratory charters, session capture on one time axis (video, every frame, CPU threads, sensors, log, saves), voice notes on a hotkey, a clip and repro package for every mark, A/B benchmark on a save with ETW stack analysis, unattended build smoke test with a PASS/WARN/FAIL verdict, unit tests and CI. |
 | [Rogue Trader bug report](https://antonandreevqa.github.io/qa-portfolio/rogue-trader/en/) ([Русский](https://antonandreevqa.github.io/qa-portfolio/rogue-trader/)) | Bugs found in Warhammer 40,000: Rogue Trader (Steam 1.3.2.13), with severity, steps, saves and videos. |
 

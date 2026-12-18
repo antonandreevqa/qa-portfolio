@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anton Andreev — QA engineer, games</title><meta name="description" content="QA engineer. 8 years in testing; in games, UFL on Unreal Engine 5, PC and consoles.">
+<style>
+:root{--bg:#fff;--card:#f7f7f8;--fg:#17181a;--mut:#5c6068;--bd:#e2e3e6;--link:#1f5fbf;--bar:#257de0;--chip:#ececee}
+@media (prefers-color-scheme:dark){:root{--bg:#141415;--card:#1d1d1f;--fg:#ececee;--mut:#a3a6ad;--bd:#303135;--link:#8ab4ff;--bar:#338ced;--chip:#2a2a2d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:940px;margin:0 auto;padding:28px 20px 56px}
+a{color:var(--link)}
+.lang{color:var(--mut);font-size:14px;margin:0 0 18px}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px}
+.role{font-size:19px;margin:0 0 10px}
+.contacts{color:var(--mut);margin:0 0 30px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:34px 0 10px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:20px 22px;margin:0 0 16px}
+.card h3{font-size:21px;line-height:1.25;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:15px}
+ul{margin:8px 0 0;padding-left:20px}li{margin:3px 0}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+@media (max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:28px}}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--bd)}
+figcaption{color:var(--mut);font-size:13px;margin-top:6px}
+.sev{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--chip);margin-right:6px;white-space:nowrap}
+.find{margin:10px 0}.find p{margin:6px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{display:inline-block;padding:8px 14px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn:hover{border-color:var(--fg)}
+svg text{fill:var(--fg);font:13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+svg .m{fill:var(--mut);font-size:12px}svg .ax{stroke:var(--bd);stroke-width:1}svg .bar{fill:var(--bar)}
+.chart{margin:14px 0 4px}.chart .cap{color:var(--mut);font-size:13px;margin:2px 0 0}
+footer{color:var(--mut);font-size:14px;margin-top:30px}
+</style></head><body><main>
+<p class="lang"><b>English</b> · <a href="ru/">Русский</a></p>
+<h1>Anton Andreev</h1>
+<p class="role">QA engineer. 8 years in testing; in games, UFL on Unreal Engine 5, PC and consoles.</p>
+<p class="contacts"><a href="mailto:anton.andreev.qa@gmail.com">anton.andreev.qa@gmail.com</a> · <a href="https://www.linkedin.com/in/akrapoy/">LinkedIn</a> · <a href="https://github.com/antonandreevqa/qa-portfolio">GitHub</a></p>
+
+<h2>Game development</h2>
+<div class="card"><h3>UFL</h3><p class="sub">An online football game on Unreal Engine 5 for PC and consoles.</p><ul><li>The player motion system (Locomotion) on Unreal Engine 5.4 and through the migration to 5.6; playtests.</li><li>Testing on PC and consoles.</li><li>Work inside the engine: Blueprints, making builds.</li><li>Side-by-side comparison of builds, running automated tests, performance checks of the engine and the game.</li><li>Network tests, the debug panel, editing configs.</li></ul></div>
+
+<h2>Games I tested on my own</h2>
+<div class="card"><h3>Sublustrum: beta test of the chapter 1 playtest</h3><p class="sub">Public playtest, Unity 6 HDRP, December 2026. Windows (Intel Arc A750, GTX Titan X) and Linux via Proton (Radeon 890M).</p>
+<div class="grid"><div>
+<p style="margin:0"><b>Main finding.</b> On the Intel Arc A750 (D3D11), turning the camera in the greenhouse gives 74–128 stutters per minute. A GTX Titan X in the same PC gives 0–3, and a Radeon 890M at the same spot gives 0. That narrowed the problem down to Intel Arc + D3D11.</p>
+<div class="chart"><svg viewBox="0 0 470 122" width="100%" role="img" aria-label="Stutters per minute when turning the camera, by graphics card"><line class="ax" x1="118.0" x2="118.0" y1="8" y2="92"/><text class="m" x="118.0" y="108" text-anchor="middle">0</text><line class="ax" x1="218.7" x2="218.7" y1="8" y2="92"/><text class="m" x="218.7" y="108" text-anchor="middle">50</text><line class="ax" x1="319.4" x2="319.4" y1="8" y2="92"/><text class="m" x="319.4" y="108" text-anchor="middle">100</text><g><title>Intel Arc A750: 74–128</title><text x="0" y="26">Intel Arc A750</text><rect class="bar" x="263.1" y="18" width="116.8" height="8" rx="4"/><text x="387.8" y="26">74–128</text></g><g><title>GTX Titan X: 0–3</title><text x="0" y="54">GTX Titan X</text><rect class="bar" x="114.0" y="46" width="14.0" height="8" rx="4"/><text x="136.0" y="54">0–3</text></g><g><title>Radeon 890M: 0</title><text x="0" y="82">Radeon 890M</text><rect class="bar" x="114.0" y="74" width="8.0" height="8" rx="4"/><text x="130.0" y="82">0</text></g></svg><p class="cap">Stutters per minute when turning the camera at one spot (lowest to highest run).</p></div>
+<ul><li>4 play sessions; on Linux, 26 one-minute automated measurement runs from saves.</li><li>7 tickets, 6 observations I have not repeated yet, 9 design suggestions.</li><li>Tickets come with steps and evidence from the sessions: clips with my voice comments, logs, saves for reproduction.</li></ul>
+</div><figure><img src="assets/sublustrum-greenhouse.jpg" alt="" loading="lazy"><figcaption>The greenhouse, where the stutter was measured (SL-001); in the frame, the phonograph from SL-003.</figcaption></figure></div>
+<div class="btns"><a class="btn main" href="sublustrum-beta/results/">Results</a><a class="btn " href="sublustrum-beta/results/ru/">Results in Russian</a><a class="btn " href="https://github.com/antonandreevqa/qa-portfolio/tree/main/sublustrum-beta#readme">How the testing was set up</a><a class="btn " href="https://github.com/antonandreevqa/qa-portfolio/tree/main/sublustrum-beta/charters">Test charters</a></div></div>
+
+<div class="card"><h3>Warhammer 40,000: Rogue Trader — bug report from a playthrough with DLC</h3><p class="sub">Steam build 1.3.2.13, April 2025. Played in Russian.</p>
+<div class="grid"><div>
+<div class="find"><p><span class="sev">Critical</span><b>RT-01.</b> Low colony Security on Dargonus blocks a DLC quest.</p><p><span class="sev">High</span><b>RT-02.</b> Precognition + extra turn: the granting character's turn is skipped.</p></div>
+<ul><li>11 bugs ranked by severity; 8 of them with a save, a video or a screenshot.</li><li>5 intermittent observations, listed separately.</li></ul>
+</div><figure><img src="assets/rogue-trader-rt04.jpg" alt="" loading="lazy"><figcaption>RT-04: Xeno-Artefacts cargo at 100% gives 0 reputation.</figcaption></figure></div>
+<div class="btns"><a class="btn main" href="rogue-trader/en/">Bug report</a><a class="btn " href="rogue-trader/">Bug report in Russian (original)</a></div></div>
+
+<footer>I did both on my own; the studios did not commission them.</footer>
+</main></body></html>

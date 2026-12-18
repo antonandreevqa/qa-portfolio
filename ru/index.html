@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Антон Андреев — QA, игры</title><meta name="description" content="QA-инженер. 8 лет в тестировании; в играх — UFL на Unreal Engine 5, ПК и консоли.">
+<style>
+:root{--bg:#fff;--card:#f7f7f8;--fg:#17181a;--mut:#5c6068;--bd:#e2e3e6;--link:#1f5fbf;--bar:#257de0;--chip:#ececee}
+@media (prefers-color-scheme:dark){:root{--bg:#141415;--card:#1d1d1f;--fg:#ececee;--mut:#a3a6ad;--bd:#303135;--link:#8ab4ff;--bar:#338ced;--chip:#2a2a2d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:940px;margin:0 auto;padding:28px 20px 56px}
+a{color:var(--link)}
+.lang{color:var(--mut);font-size:14px;margin:0 0 18px}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px}
+.role{font-size:19px;margin:0 0 10px}
+.contacts{color:var(--mut);margin:0 0 30px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:34px 0 10px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:20px 22px;margin:0 0 16px}
+.card h3{font-size:21px;line-height:1.25;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 12px;font-size:15px}
+ul{margin:8px 0 0;padding-left:20px}li{margin:3px 0}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+@media (max-width:760px){.grid{grid-template-columns:1fr}h1{font-size:28px}}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--bd)}
+figcaption{color:var(--mut);font-size:13px;margin-top:6px}
+.sev{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--chip);margin-right:6px;white-space:nowrap}
+.find{margin:10px 0}.find p{margin:6px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{display:inline-block;padding:8px 14px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn:hover{border-color:var(--fg)}
+svg text{fill:var(--fg);font:13px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+svg .m{fill:var(--mut);font-size:12px}svg .ax{stroke:var(--bd);stroke-width:1}svg .bar{fill:var(--bar)}
+.chart{margin:14px 0 4px}.chart .cap{color:var(--mut);font-size:13px;margin:2px 0 0}
+footer{color:var(--mut);font-size:14px;margin-top:30px}
+</style></head><body><main>
+<p class="lang"><a href="../">English</a> · <b>Русский</b></p>
+<h1>Антон Андреев</h1>
+<p class="role">QA-инженер. 8 лет в тестировании; в играх — UFL на Unreal Engine 5, ПК и консоли.</p>
+<p class="contacts"><a href="mailto:anton.andreev.qa@gmail.com">anton.andreev.qa@gmail.com</a> · <a href="https://www.linkedin.com/in/akrapoy/">LinkedIn</a> · <a href="https://github.com/antonandreevqa/qa-portfolio">GitHub</a></p>
+
+<h2>Работа в геймдеве</h2>
+<div class="card"><h3>UFL</h3><p class="sub">Онлайн-футбол на Unreal Engine 5 для ПК и консолей.</p><ul><li>Система движения игроков (Locomotion) на Unreal Engine 5.4 и при миграции на 5.6; плейтесты.</li><li>Тестирование на ПК и консолях.</li><li>Работа в движке: блупринты, сборка билдов.</li><li>Параллельное сравнение билдов, запуск автотестов, проверка производительности движка и игры.</li><li>Сетевые тесты, debug-панель, правка конфигов.</li></ul></div>
+
+<h2>Игры, которые тестировал сам</h2>
+<div class="card"><h3>Sublustrum: бета-тест плейтеста главы 1</h3><p class="sub">Публичный плейтест, Unity 6 HDRP, декабрь 2026. Windows (Intel Arc A750, GTX Titan X) и Linux через Proton (Radeon 890M).</p>
+<div class="grid"><div>
+<p style="margin:0"><b>Главная находка.</b> На Intel Arc A750 (D3D11) поворот камеры в оранжерее даёт 74–128 заиканий в минуту. GTX Titan X в том же ПК — 0–3, Radeon 890M в той же точке — 0: проблема сузилась до связки Intel Arc + D3D11.</p>
+<div class="chart"><svg viewBox="0 0 470 122" width="100%" role="img" aria-label="Заикания в минуту при повороте камеры по видеокартам"><line class="ax" x1="118.0" x2="118.0" y1="8" y2="92"/><text class="m" x="118.0" y="108" text-anchor="middle">0</text><line class="ax" x1="218.7" x2="218.7" y1="8" y2="92"/><text class="m" x="218.7" y="108" text-anchor="middle">50</text><line class="ax" x1="319.4" x2="319.4" y1="8" y2="92"/><text class="m" x="319.4" y="108" text-anchor="middle">100</text><g><title>Intel Arc A750: 74–128</title><text x="0" y="26">Intel Arc A750</text><rect class="bar" x="263.1" y="18" width="116.8" height="8" rx="4"/><text x="387.8" y="26">74–128</text></g><g><title>GTX Titan X: 0–3</title><text x="0" y="54">GTX Titan X</text><rect class="bar" x="114.0" y="46" width="14.0" height="8" rx="4"/><text x="136.0" y="54">0–3</text></g><g><title>Radeon 890M: 0</title><text x="0" y="82">Radeon 890M</text><rect class="bar" x="114.0" y="74" width="8.0" height="8" rx="4"/><text x="130.0" y="82">0</text></g></svg><p class="cap">Заикания в минуту при повороте камеры в одной точке (от лучшего прогона до худшего).</p></div>
+<ul><li>4 сессии игры; на Linux — 26 минутных автозамеров с сохранений.</li><li>7 тикетов, 6 наблюдений, которым ещё нужен повтор, 9 предложений по дизайну.</li><li>В тикетах — шаги и доказательства из сессий: клипы с моими голосовыми комментариями, логи, сохранения для повтора.</li></ul>
+</div><figure><img src="../assets/sublustrum-greenhouse.jpg" alt="" loading="lazy"><figcaption>Оранжерея, где замерены заикания (SL-001); в кадре — фонограф из SL-003.</figcaption></figure></div>
+<div class="btns"><a class="btn main" href="../sublustrum-beta/results/ru/">Результаты</a><a class="btn " href="../sublustrum-beta/results/">Results in English</a><a class="btn " href="https://github.com/antonandreevqa/qa-portfolio/blob/main/sublustrum-beta/README.ru.md">Как устроена проверка</a><a class="btn " href="https://github.com/antonandreevqa/qa-portfolio/tree/main/sublustrum-beta/charters/ru">Чартеры</a></div></div>
+
+<div class="card"><h3>Warhammer 40,000: Rogue Trader — баг-репорт по прохождению с DLC</h3><p class="sub">Steam, сборка 1.3.2.13, апрель 2025. Играл на русском.</p>
+<div class="grid"><div>
+<div class="find"><p><span class="sev">Критический</span><b>RT-01.</b> Низкая безопасность колонии на Даргонусе закрывает квест DLC.</p><p><span class="sev">Высокий</span><b>RT-02.</b> «Предусмотрительность» + дополнительный ход: ход дающего пропускается.</p></div>
+<ul><li>11 багов по критичности; у 8 — сейв, видео или скриншот.</li><li>5 плавающих наблюдений — отдельным списком.</li></ul>
+</div><figure><img src="../assets/rogue-trader-rt04.jpg" alt="" loading="lazy"><figcaption>RT-04: грузы ксеноартефактов на 100% дают 0 репутации.</figcaption></figure></div>
+<div class="btns"><a class="btn main" href="../rogue-trader/">Баг-репорт</a><a class="btn " href="../rogue-trader/en/">Bug report in English</a></div></div>
+
+<footer>Обе работы мои: играл и проверял сам, студии не заказывали.</footer>
+</main></body></html>
