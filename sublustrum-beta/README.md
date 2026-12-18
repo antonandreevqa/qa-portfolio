@@ -1,10 +1,12 @@
+**English** · [Русский](README.ru.md)
+
 # Sublustrum beta toolkit
 
 [![tests](https://github.com/antonandreevqa/qa-portfolio/actions/workflows/sublustrum-tests.yml/badge.svg)](https://github.com/antonandreevqa/qa-portfolio/actions/workflows/sublustrum-tests.yml)
 
 A test setup I built for the public playtest of the Sublustrum remake, chapter 1. It turns a manual play session into a ticket that a technical team can verify without me: what the player saw, what the game and the hardware were doing in the same second, where the player marked the problem, which save reproduces it, and what the game wrote to its log. On top of that it runs repeatable measurements on a save (settings A/B, ETW traces) and an unattended smoke test of a new build with a PASS / WARN / FAIL verdict against a baseline.
 
-Findings are not published here: they go to the studio first. This folder has the method, the charters, the scripts and the tests.
+Results (tickets, clips, performance, suggestions) are in [results/](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/); the studio saw them first. This folder has the method, the charters, the scripts and the tests.
 
 | | |
 |---|---|

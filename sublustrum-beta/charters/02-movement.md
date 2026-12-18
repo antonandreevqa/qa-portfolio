@@ -1,3 +1,5 @@
+**English** · [Русский](ru/02-movement.md)
+
 # 02 — Movement and camera
 
 **Mission:** Explore walking pace, collision and camera in the free-roaming 3D house, with repeated passes through the same rooms and doorways, to discover whether the studio's speed change has regressed and whether movement introduces new failures.

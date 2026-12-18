@@ -1,0 +1,19 @@
+[English](README.md) · **Русский**
+
+# Антон Андреев — портфолио QA
+
+QA-инженер, восемь лет в тестировании. Недавний проект в геймдеве — UFL на Unreal Engine 5.4 и 5.6, ПК и консоли.
+
+## Что здесь
+
+| Проект | Что показывает |
+|---|---|
+| [Бета-тест Sublustrum: результаты](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/ru/) ([English](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/)) | Бета-тест публичного плейтеста первой главы Sublustrum (Unity 6 HDRP) на Windows (Intel Arc A750, GTX Titan X) и Linux/Proton (Radeon 890M): 13 тикетов с шагами, клипами и сохранениями для повтора, заикания при повороте камеры, сужены до связки Intel Arc + D3D11 сравнением трёх видеокарт, 26 прогонов смоука, 9 предложений по дизайну. |
+| [Сэтап бета-теста Sublustrum](sublustrum-beta/README.ru.md) | Как устроено тестирование: исследовательские чартеры, запись сессии на одной оси времени (видео, каждый кадр, потоки CPU, датчики, лог, сохранения), голосовые отметки по горячей клавише, клип и пакет для повтора к каждой отметке, A/B-замер по сохранению с разбором стеков ETW, автоматический смоук билда с вердиктом PASS/WARN/FAIL, юнит-тесты и CI. |
+| [Баг-репорт Rogue Trader](https://antonandreevqa.github.io/qa-portfolio/rogue-trader/) ([English](https://antonandreevqa.github.io/qa-portfolio/rogue-trader/en/)) | Баги Warhammer 40,000: Rogue Trader (Steam 1.3.2.13): критичность, шаги, сейвы и видео. |
+
+У каждой страницы есть русская и английская версии. В английских названия — из официальной английской локализации игр; в отчёте по Rogue Trader (играл на русском) у нескольких подписей, которые не удалось сверить, рядом стоит русский оригинал.
+
+## Контакты
+
+anton.andreev.qa@gmail.com · [LinkedIn](https://www.linkedin.com/in/akrapoy/)

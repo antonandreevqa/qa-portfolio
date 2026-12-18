@@ -1,3 +1,5 @@
+**English** · [Русский](ru/09-performance.md)
+
 # 09 — Performance
 
 **Mission:** Explore frame rate, frame time and audio output across the lowest and highest presets, an upscaler and two audio outputs, using PresentMon at a fixed spot and a fixed walk, to discover frame-time problems and output-dependent audio loss.

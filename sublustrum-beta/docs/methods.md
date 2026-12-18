@@ -1,3 +1,5 @@
+**English** · [Русский](ru/methods.md)
+
 [← Sublustrum beta toolkit](../README.md)
 
 # Methods

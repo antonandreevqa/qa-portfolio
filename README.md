@@ -1,3 +1,5 @@
+**English** · [Русский](README.ru.md)
+
 # Anton Andreev — QA portfolio
 
 QA engineer, eight years in QA. Recent games work: UFL on Unreal Engine 5.4 and 5.6, PC and consoles.
@@ -6,8 +8,11 @@ QA engineer, eight years in QA. Recent games work: UFL on Unreal Engine 5.4 and 
 
 | Project | What it shows |
 |---|---|
-| [Rogue Trader bug report](rogue-trader/) | Bugs found in Warhammer 40,000: Rogue Trader (Steam 1.3.2.13), with severity, steps, saves and videos. Russian. |
-| [Sublustrum beta toolkit](sublustrum-beta/) | Test toolkit for the public playtest of Sublustrum, chapter 1 (Unity, Windows + Linux/Proton): exploratory charters, session capture on one time axis (video, every frame, CPU threads, sensors, log, saves), a clip and repro package for every bug mark, A/B benchmark on a save with ETW stack analysis, unattended build smoke test with a PASS/WARN/FAIL verdict, unit tests and CI. Technical documentation included; findings go to the studio first. |
+| [Sublustrum beta test: results](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/) ([Русский](https://antonandreevqa.github.io/qa-portfolio/sublustrum-beta/results/ru/)) | Beta test of the public playtest of Sublustrum, chapter 1 (Unity 6 HDRP), on Windows (Intel Arc A750, GTX Titan X) and Linux/Proton (Radeon 890M): 13 tickets with steps, clips and saves for reproduction, a camera-turn stutter narrowed down to Intel Arc + D3D11 by comparing three GPUs, 26 smoke runs, 9 design suggestions. |
+| [Sublustrum beta toolkit](sublustrum-beta/) | How the testing was set up: exploratory charters, session capture on one time axis (video, every frame, CPU threads, sensors, log, saves), voice notes on a hotkey, a clip and repro package for every mark, A/B benchmark on a save with ETW stack analysis, unattended build smoke test with a PASS/WARN/FAIL verdict, unit tests and CI. |
+| [Rogue Trader bug report](https://antonandreevqa.github.io/qa-portfolio/rogue-trader/en/) ([Русский](https://antonandreevqa.github.io/qa-portfolio/rogue-trader/)) | Bugs found in Warhammer 40,000: Rogue Trader (Steam 1.3.2.13), with severity, steps, saves and videos. |
+
+Every page has a Russian and an English version. English versions use the names from the games' official English localisation; in the Rogue Trader report, which I played in Russian, a few labels I could not check carry the Russian original next to them.
 
 ## Contact
 

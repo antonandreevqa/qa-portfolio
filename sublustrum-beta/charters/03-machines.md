@@ -1,3 +1,5 @@
+**English** · [Русский](ru/03-machines.md)
+
 # 03 — Machines and feedback
 
 **Mission:** Explore the valves, taps and the basement cooling machine with a fixed before / action / repeat procedure to discover whether every accepted action produces a visible or audible state change, and whether repeated actions are consistent.

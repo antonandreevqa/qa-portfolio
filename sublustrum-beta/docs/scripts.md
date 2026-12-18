@@ -1,3 +1,5 @@
+**English** · [Русский](ru/scripts.md)
+
 [← Sublustrum beta toolkit](../README.md)
 
 # Script reference

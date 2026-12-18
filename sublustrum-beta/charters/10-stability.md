@@ -1,3 +1,5 @@
+**English** · [Русский](ru/10-stability.md)
+
 # 10 — Crashes and logs
 
 **Mission:** Explore the redacted logs of completed sessions, plus an optional short replay of a known route, to discover exceptions, crashes and hangs on exit.

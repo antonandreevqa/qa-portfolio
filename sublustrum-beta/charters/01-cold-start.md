@@ -1,3 +1,5 @@
+**English** · [Русский](ru/01-cold-start.md)
+
 # 01 — Cold start
 
 **Mission:** Explore the first hour of chapter 1 from an empty profile, without a guide and without prior knowledge of the 2008 original, to discover whether the game makes clear what the player is expected to do.

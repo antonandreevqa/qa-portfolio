@@ -1,3 +1,5 @@
+**English** · [Русский](ru/06-inventory-controls.md)
+
 # 06 — Inventory and controls
 
 **Mission:** Explore the spiral inventory and key rebinding with repeated open/close cycles, take/drop cycles and a rebind–restore–restart sequence to discover lost or duplicated items, UI leftovers, and bindings that do not apply or do not persist.

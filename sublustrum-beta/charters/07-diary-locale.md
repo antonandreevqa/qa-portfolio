@@ -1,3 +1,5 @@
+**English** · [Русский](ru/07-diary-locale.md)
+
 # 07 — Diary and localization (RU, then EN)
 
 **Mission:** Explore diary text and voice-over in Russian and then English, switching language on the same save, to discover voice-over cut-offs, stale page hints, subtitle–voice mismatches, truncated strings and mixed-language UI.

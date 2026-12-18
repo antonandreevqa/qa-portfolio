@@ -1,3 +1,5 @@
+**English** · [Русский](ru/architecture.md)
+
 [← Sublustrum beta toolkit](../README.md)
 
 # Architecture

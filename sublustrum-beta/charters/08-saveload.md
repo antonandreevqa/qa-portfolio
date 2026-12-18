@@ -1,3 +1,5 @@
+**English** · [Русский](ru/08-saveload.md)
+
 # 08 — Save and load
 
 **Mission:** Explore saving, loading, quitting and continuing through a fixed matrix of save/exit paths to discover state that is not restored, state leaking between saves, and saves that cannot be loaded.

@@ -1,3 +1,5 @@
+**English** · [Русский](ru/00-regressions.md)
+
 # 00 — Studio fix list → charter mapping
 
 This is a reference page, not a session charter. `Start-Session.ps1 -Charter 00-regressions` refuses to open a session by design.
