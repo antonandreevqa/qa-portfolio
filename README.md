@@ -2,7 +2,7 @@
 
 # Anton Andreev — QA portfolio
 
-QA engineer, eight years in QA. Recent games work: UFL on Unreal Engine 5.4 and 5.6, PC and consoles.
+QA engineer and tech enthusiast, eight years in QA. Recent games work: UFL on Unreal Engine 5.4 and 5.6, PC and consoles.
 
 **Site: https://antonandreevqa.github.io/qa-portfolio/** (who I am and the main finding of each project on one page).
 
