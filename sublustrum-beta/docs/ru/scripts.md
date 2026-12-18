@@ -12,14 +12,14 @@
 |---|---|---|---|
 | `Get-Playtest.ps1` | перед сессией | библиотеки Steam, манифесты приложений | build id плейтеста (Steam мог его обновить) |
 | `Start-Session.ps1` | перед сессией | чартер, язык, пресет, апскейлер, разрешение, вывод звука, build id | `sessions\<id>\session.json` (железо без имени компьютера и пользователя), пустой `bugs.json` |
-| `save_watch.py` | от запуска до остановки | папка сохранений | `saves\HHMMSS\`: полный набор после каждого сохранения, которое пишет игра; `saves\index.jsonl` |
+| `save_watch.py` | стартует до запуска игры, работает до остановки | папка сохранений | `saves\HHMMSS\`: полный набор после каждого сохранения, которое пишет игра; `saves\index.jsonl` |
 | `cpu_overlay.py` | начало записи | `psutil`, последний CSV LibreHardwareMonitor | окно с сеткой потоков 8×8 в правом верхнем углу; `video\cpu-threads.csv` каждые 0.5 с |
 | `audio_loopback.py` | начало записи | устройство вывода по умолчанию (loopback) | `audio.pcm` (s16le, 48 кГц, стерео) + `audio.json` |
 | ffmpeg | начало записи | рабочий стол (`ddagrab`) | `session.mkv`, `progress.txt`; нулевая точка видео в `video\clock.json` |
 | `Collect-Session.ps1` → `redact_log.py` | после остановки | `Player.log` из LocalLow | `logs\raw\` (никогда не покидает машину), `logs\redacted\`, `capture.json` |
 | `Snapshot-System.ps1` | старт и остановка | реестр, powercfg, журналы событий Windows | `system-start.json`, `system-stop.json`: настройки игры без идентификаторов, план питания, HAGS, игровой режим, GPU и память, события Windows без текста |
-| `proc_mon.py` | от запуска до остановки | процесс игры, счётчики GPU (PDH) | `video\proc.csv`, `video\threads.csv`, `video\bg.csv` |
-| `log_tail.py` | от запуска до остановки | `Player.log` по мере записи | `video\logtimes.csv`: настенное время по номеру строки, число строк со звуками и исключениями |
+| `proc_mon.py` | стартует до запуска игры, работает до остановки | процесс игры, счётчики GPU (PDH) | `video\proc.csv`, `video\threads.csv`, `video\bg.csv` |
+| `log_tail.py` | стартует до запуска игры, работает до остановки | `Player.log` по мере записи | `video\logtimes.csv`: реальное время по номеру строки, число строк со звуками и исключениями |
 | `cut_marks.py` | разбор | метки, `clock.json`, кадры, потоки CPU, звук, индекс сохранений | `video\clips\mNN.mkv` (копия видеопотока, звук в PCM, без перекодирования; рассинхрон ≤ 4 мс), `mNN.pmcap.csv`, `mNN.cpu.csv`, `index.json` |
 | `hitches.py` | разбор | кадры, потоки CPU, метки, `procs.json` | `video\hitches.json`: события, причины, эталонные окна |
 | `audio_hitch.py` | разбор | кадры, `audio.pcm`, метки | `video\audio_hitch.json`: заикания против начал звуков |

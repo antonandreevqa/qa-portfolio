@@ -6,7 +6,7 @@
 
 ## Одна шкала времени
 
-| Источник | Как получается настенное время | Точность |
+| Источник | Как получается реальное время | Точность |
 |---|---|---|
 | PresentMon | начало записи из имени файла (`YYMMDD-HHMMSS`) + `TimeInSeconds` кадра | сдвиг всего файла — до 1 с; внутри файла — микросекунды |
 | Видео | `started_at` = момент, когда в `progress.txt` впервые появляется `frame>0`, минус `out_time_us` | десятки миллисекунд |
@@ -41,7 +41,7 @@ video/cpu-threads.csv  64 потока: максимум / среднее / вы
 video/proc.csv         процесс игры: CPU, память, page faults, диск, VRAM (игры и всей карты)
 video/threads.csv      8 самых занятых потоков игры по именам, главный поток помечен
 video/bg.csv           фоновые процессы выше 1 % ядра, каждые 5 с
-video/logtimes.csv     настенное время строк Player.log (номера строк, звуки, исключения)
+video/logtimes.csv     реальное время строк Player.log (номера строк, звуки, исключения)
 system-start.json, system-stop.json   настройки игры и состояние системы; события Windows
 bench/<variant>/       phases.jsonl, pmcap, repN.etl, repN.stacks*.csv; bench/report.md
 video/hitches.json     события-заикания и сводка

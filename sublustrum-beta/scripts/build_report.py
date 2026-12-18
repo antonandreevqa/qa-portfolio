@@ -386,7 +386,7 @@ def render(session, bugs, capture, titles, session_dir, report_path, hw):
 <main>
   <p class="lead">Sublustrum, глава 1 · отчёт сессии · собран {generated}</p>
   <h1>{sid}</h1>
-  <p class="banner">В лист для собеседования входят только тикеты с anton_yes true. Подтверждено: {confirmed}. Черновиков, которые на печать не выводятся: {drafts}.</p>
+  <p class="banner">В итоговый отчёт входят только тикеты с anton_yes true. Подтверждено: {confirmed}. Черновиков, которые на печать не выводятся: {drafts}.</p>
   <h2>Машина и настройки</h2>
   <table>{hardware}</table>
   <h2>Заметки сессии</h2>

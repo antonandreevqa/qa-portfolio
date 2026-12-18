@@ -20,7 +20,7 @@ Replaying the chapter is not required.
 ## Areas and heuristics
 
 1. **Log review.** For each collected session open `logs/redacted`, not `logs/raw`. Search for `Exception`, `Crash`, `Fatal`.
-2. **Replay (20 min, no new puzzle).** Walk the already opened rooms of the house, open the inventory, save, load, switch the language to English and back (unless charter 08 has already shown it broken). The aim is to provoke an exception on a known route, not to find new content.
+2. **Replay (20 min, no new puzzle).** Walk the already opened rooms of the house, open the inventory, save, load, switch the language to English and back (unless charter 07 has already shown it broken). The aim is to provoke an exception on a known route, not to find new content.
 3. **Exit.** Quit through the game's own exit. If the process is still running more than a minute after exit, kill it, file a separate `stability` ticket "process hangs after exit", then run `Collect-Session` immediately.
 4. **Crash mid-game.** Do not relaunch the game before `Collect-Session`: `Player-prev.log` may be the only copy, and the next launch overwrites it. Collection takes both `Player.log` and `Player-prev.log` if they changed within the session window.
 
