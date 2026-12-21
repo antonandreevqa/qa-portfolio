@@ -74,7 +74,7 @@ table.fb th{color:var(--mut);font-weight:550;font-size:12px}
 </ul></div>
 <div class="card"><h2>What I tested</h2>
 <p>The open beta of Heroes of Might and Magic: Olden Era (Unfrozen, Steam 3105440), version 0.82.15 BETA (buildid 27061864), Unity 6, IL2CPP, D3D11. The game is built for Windows only; I played on Linux via Proton, on a laptop with integrated graphics — the closest thing to a handheld PC that I own.</p>
-<p>The first session followed the <a href="https://github.com/antonandreevqa/qa-portfolio/blob/main/olden-era-beta/charters/01-cold-start.md">cold start charter</a>, then the beta campaign under the <a href="https://github.com/antonandreevqa/qa-portfolio/blob/main/olden-era-beta/charters/02-adventure-map.md">adventure map charter</a>: missions 1–3, battles, towns, saves. When the campaign broke, I switched to isolating the blocker: saves before and after, repeats by different routes, mission 3.</p></div>
+<p>The first session followed the cold start charter, then the beta campaign under the adventure map charter: missions 1–3, battles, towns, saves. When the campaign broke, I switched to isolating the blocker: saves before and after, repeats by different routes, mission 3.</p></div>
 <div class="card"><h2>How I tested</h2>
 <p class="sub">Data capture and ticket drafts are automated: Python scripts and an AI agent working to my specs. I play, correct and decide. Details are in the <a href="https://github.com/antonandreevqa/qa-portfolio/tree/main/olden-era-beta#readme">setup description</a>.</p>
 <div class="flow">
@@ -91,7 +91,7 @@ table.fb th{color:var(--mut);font-weight:550;font-size:12px}
 <li><b>I mark things by voice without leaving the game.</b> The remark is tied to the time at once, and the ticket gets my words from that moment; the report has short quotes.</li>
 <li><b>I repeated the blocker by three routes.</b> The M2Q2_dial2 dialog twice, from different saves; the branch without the dialog via the Raiders’ Camp; mission 3 with a trophy. That shows the problem is the id counter, not one quest.</li>
 <li><b>I decide severity.</b> Blocker means it breaks saves and the campaign (OE-011, OE-010); artifacts that cannot be picked up are “major” (OE-001); scenarios without autosaves by default are “minor” (OE-013); remarks and suggestions are separate.</li>
-<li><b>I check voice notes against the recording.</b> What the video, log and saves don’t confirm, I drop or rewrite: “the book shakes” and “stuck after the fairies” turned out to be something else, and mission 3 experience hits an intended level cap.</li>
+<li><b>I check voice notes against the recording.</b> What the video, log and saves don’t confirm, I drop or rewrite: “stuck after the fairies” turned out to be a ring that cannot be picked up (OE-001), and mission 3 experience hits an intended level cap.</li>
 <li><b>I lowered the difficulty to one below maximum</b> to get further into the campaign and cover more missions.</li>
 </ul>
 <h3 class="ch"><i class="who ai">scripts and agent</i> What is automated</h3>
